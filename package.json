@@ -37,7 +37,7 @@
     "format": "tsds format",
     "prepublishOnly": "tsds validate",
     "test": "npm run test:browser && tsds test:node --no-timeouts",
-    "test:browser": "tsds test:browser --config wtr.config.mjs test/unit/env.test.ts test/unit/requiredEnv.test.ts test/exports/import.test.ts test/exports/import.test.mjs test/exports/umd.browser.ts",
+    "test:browser": "tsds test:browser --config wtr.config.mjs test/unit/env.test.ts test/unit/required-env.test.ts test/exports/import.test.ts test/exports/import.test.mjs test/exports/umd.browser.ts",
     "test:engines": "npm run test:browser && nvu engines tsds test:node --no-timeouts",
     "version": "tsds version"
   },
